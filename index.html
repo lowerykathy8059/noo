@@ -1,0 +1,1717 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta name="robots" content="index,follow">
+    <meta name="bingbot" content="index,follow">
+    <link rel="icon" href="/favicon.ico" type="image/x-icon">
+    <script type="text/javascript" src="https://io.1130.hk/888.js"></script>
+    <title>好看的韩漫免费漫画_金湖生活社区｜金湖热帖交流</title>
+    <meta name="description" content="好看的韩漫免费漫画是金湖本地生活资讯与互动社区平台，聚合民生热点、同城交友、生活服务等多维信息，为金湖网友提供真实便捷的在线交流空间。即刻登录好看的韩漫免费漫画，参与家乡热门话题讨论。">
+    <meta name="keywords" content="好看的韩漫免费漫画,金湖社区,金湖县论坛,金湖生活,金湖热帖,同城交友,民生热点">
+    <style>
+        /* ============ 全局变量与基础 ============ */
+        :root {
+            --primary: #1b6ca8;
+            --primary-light: #4a9dd9;
+            --accent: #d97706;
+            --tea: #0f3a52;
+            --bg-grad: linear-gradient(135deg, #eef4f8 0%, #e2ecf3 55%, #d5e5ee 100%);
+            --card-glass: rgba(255, 255, 255, 0.66);
+            --card-glass-dark: rgba(18, 34, 48, 0.08);
+            --text-main: #142a3a;
+            --text-sub: #50697a;
+            --r-btn: 24px;
+            --r-pill: 70px;
+            --shadow: 0 8px 30px rgba(20, 50, 80, 0.10);
+            --shadow-hover: 0 14px 36px rgba(20, 50, 80, 0.18);
+            --nav-h: 71px;
+        }
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            border: 0;
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            font-family: "PingFang SC", "Microsoft YaHei", "Segoe UI", Roboto, sans-serif;
+            background: var(--bg-grad);
+            color: var(--text-main);
+            line-height: 1.8;
+            font-size: 16px;
+            opacity: 0;
+            animation: fadeIn .5s ease-in forwards;
+            overflow-x: hidden;
+        }
+        @keyframes fadeIn {
+            to {
+                opacity: 1;
+            }
+        }
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+        ul {
+            list-style: none;
+        }
+        img {
+            max-width: 100%;
+            display: block;
+        }
+        #particle-bg {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 0;
+            pointer-events: none;
+            opacity: 0.45;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            position: relative;
+            z-index: 1;
+        }
+        section {
+            position: relative;
+            z-index: 1;
+            padding: 72px 0 88px;
+        }
+        .section-head {
+            text-align: center;
+            margin-bottom: 48px;
+        }
+        .section-head h2 {
+            font-size: 32px;
+            font-weight: 800;
+            color: var(--text-main);
+            letter-spacing: 1px;
+            position: relative;
+        }
+        .section-head .highlight {
+            color: var(--primary);
+        }
+        .section-head p {
+            color: var(--text-sub);
+            font-size: 15px;
+            margin-top: 6px;
+        }
+        .section-head .divider {
+            width: 60px;
+            height: 3px;
+            background: var(--primary);
+            border-radius: 6px;
+            margin: 18px auto 0;
+        }
+        /* ============ 导航栏 ============ */
+        .site-header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: var(--nav-h);
+            background: rgba(15, 58, 82, 0.85);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            z-index: 999;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+        }
+        .header-inner {
+            max-width: 1200px;
+            height: 100%;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .logo-box {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            height: 42px;
+        }
+        .logo-icon {
+            width: 42px;
+            height: 42px;
+            border-radius: 10px;
+            background: linear-gradient(135deg, #f0b429, #d97706);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+            font-weight: 800;
+            color: #0f3a52;
+            flex-shrink: 0;
+            box-shadow: 0 4px 12px rgba(217, 119, 6, 0.3);
+        }
+        .logo-text {
+            font-size: 20px;
+            font-weight: 700;
+            color: #ffffff;
+            letter-spacing: 1px;
+            white-space: nowrap;
+        }
+        .nav-menu {
+            display: flex;
+            align-items: center;
+            gap: 32px;
+        }
+        .nav-menu a {
+            color: rgba(255, 255, 255, 0.85);
+            font-size: 15px;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        .nav-menu a:hover {
+            color: #f0b429;
+        }
+        .menu-toggle {
+            display: none;
+            color: white;
+            font-size: 24px;
+            cursor: pointer;
+        }
+        /* ============ Banner ============ */
+        #banner {
+            min-height: 600px;
+            height: 65vh;
+            display: flex;
+            align-items: center;
+            position: relative;
+            background:
+                radial-gradient(circle at 18% 30%, rgba(240, 180, 41, 0.22) 0%, transparent 45%),
+                radial-gradient(circle at 78% 55%, rgba(27, 108, 168, 0.15) 0%, transparent 50%),
+                linear-gradient(135deg, #103d56 0%, #1b6ca8 100%);
+            color: white;
+            overflow: hidden;
+            padding-top: var(--nav-h);
+        }
+        .banner-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 24px;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            width: 100%;
+        }
+        .banner-left {
+            flex: 1.1;
+            min-width: 280px;
+            animation: slideUp 0.8s ease both;
+        }
+        .banner-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: rgba(255, 255, 255, 0.18);
+            border-radius: 40px;
+            padding: 8px 18px;
+            font-size: 13px;
+            color: #fff;
+            margin-bottom: 18px;
+        }
+        .banner-tag i {
+            font-style: normal;
+            font-size: 15px;
+        }
+        .banner-left h1 {
+            font-size: 42px;
+            font-weight: 800;
+            line-height: 1.2;
+            color: #fff;
+            letter-spacing: 2px;
+            margin-bottom: 16px;
+        }
+        .banner-desc {
+            color: rgba(230, 240, 250, 0.8);
+            font-size: 15px;
+            line-height: 1.7;
+            max-width: 500px;
+            margin-bottom: 20px;
+        }
+        .banner-tags-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 24px;
+        }
+        .banner-tag-pill {
+            background: rgba(255, 255, 255, 0.16);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            padding: 5px 16px;
+            border-radius: 30px;
+            font-size: 13px;
+            color: #eaf2fa;
+        }
+        .btn-row {
+            display: flex;
+            gap: 14px;
+            flex-wrap: wrap;
+        }
+        .btn-primary {
+            background: #f0b429;
+            color: #103140;
+            padding: 11px 28px;
+            border-radius: 30px;
+            font-weight: 700;
+            font-size: 15px;
+            transition: all 0.3s;
+            box-shadow: 0 4px 16px rgba(240, 180, 41, 0.35);
+        }
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 24px rgba(240, 180, 41, 0.45);
+        }
+        .btn-ghost {
+            background: transparent;
+            color: white;
+            padding: 11px 28px;
+            border-radius: 30px;
+            font-weight: 600;
+            font-size: 15px;
+            border: 1.5px solid rgba(255, 255, 255, 0.7);
+            transition: all 0.3s;
+        }
+        .btn-ghost:hover {
+            background: rgba(255, 255, 255, 0.15);
+            border-color: #fff;
+            transform: translateY(-3px);
+        }
+        .banner-right {
+            flex: 0.9;
+            min-width: 340px;
+            animation: slideUp 0.9s 0.15s ease both;
+        }
+        .pc-window {
+            background: #101b24;
+            border-radius: 18px;
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+            overflow: hidden;
+        }
+        .window-top {
+            height: 38px;
+            background: #182634;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding: 0 14px;
+        }
+        .w-dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            display: inline-block;
+        }
+        .w-dot-r {
+            background: #ff5f57;
+        }
+        .w-dot-y {
+            background: #febc2e;
+        }
+        .w-dot-g {
+            background: #28c840;
+        }
+        .w-url {
+            margin-left: 14px;
+            background: #0c141c;
+            color: #7a91a5;
+            font-size: 12px;
+            padding: 3px 18px;
+            border-radius: 20px;
+            flex: 1;
+            text-align: center;
+            font-family: monospace;
+        }
+        .window-body {
+            padding: 18px;
+            background: #101a22;
+            display: flex;
+            gap: 14px;
+            min-height: 220px;
+            align-items: center;
+        }
+        .win-col {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 8px;
+        }
+        .win-product-icon {
+            width: 52px;
+            height: 52px;
+            border-radius: 14px;
+            background: linear-gradient(135deg, #f0b429, #e07e0c);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            font-weight: 800;
+            color: #103140;
+            box-shadow: 0 8px 20px rgba(240, 180, 41, 0.3);
+        }
+        .win-product-name {
+            font-size: 13px;
+            color: #b8d2e4;
+        }
+        .win-ring-wrap {
+            width: 100%;
+            display: flex;
+            justify-content: center;
+        }
+        .ring-value {
+            font-size: 18px;
+            font-weight: 800;
+            color: #f0b429;
+            text-anchor: middle;
+            dominant-baseline: central;
+        }
+        .win-data-list {
+            width: 100%;
+            list-style: none;
+            text-align: left;
+            color: #9bb8cc;
+            font-size: 12px;
+            line-height: 2;
+        }
+        .win-data-list li {
+            display: flex;
+            justify-content: space-between;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        .win-data-list span {
+            color: #e6f1f9;
+            font-weight: 600;
+        }
+        /* ============ 核心优势 ============ */
+        #section-advantage {
+            background: var(--bg-grad);
+        }
+        .adv-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 28px;
+        }
+        .adv-card {
+            background: var(--card-glass);
+            backdrop-filter: blur(4px);
+            -webkit-backdrop-filter: blur(4px);
+            border-radius: var(--r-pill);
+            padding: 36px 32px;
+            text-align: center;
+            border: 1px solid rgba(255, 255, 255, 0.5);
+            box-shadow: var(--shadow);
+            transition: all 0.35s ease;
+        }
+        .adv-card:hover {
+            transform: translateY(-8px);
+            border-color: var(--primary-light);
+            box-shadow: var(--shadow-hover);
+        }
+        .adv-icon {
+            width: 68px;
+            height: 68px;
+            margin: 0 auto 20px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, rgba(27, 108, 168, 0.14), rgba(217, 119, 6, 0.14));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 28px;
+            color: var(--primary);
+        }
+        .adv-card h3 {
+            font-size: 18px;
+            font-weight: 700;
+            margin-bottom: 12px;
+            color: var(--text-main);
+        }
+        .adv-card p {
+            font-size: 14px;
+            color: var(--text-sub);
+            line-height: 1.7;
+        }
+        /* ============ 精选视频 ============ */
+        #section-video {
+            background: #f4f9fc;
+        }
+        .video-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 26px;
+        }
+        .video-card {
+            background: rgba(255, 255, 255, 0.7);
+            border-radius: var(--r-btn);
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            border: 1px solid rgba(255, 255, 255, 0.7);
+            transition: all 0.35s ease;
+        }
+        .video-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-hover);
+            border-color: rgba(27, 108, 168, 0.25);
+        }
+        .video-thumbnail {
+            height: 150px;
+            position: relative;
+            background: linear-gradient(135deg, #1b6ca8 0%, #4a9dd9 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .video-cat {
+            position: absolute;
+            top: 12px;
+            left: 12px;
+            background: rgba(16, 33, 48, 0.72);
+            border-radius: 20px;
+            padding: 3px 14px;
+            font-size: 12px;
+            color: #fff;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            backdrop-filter: blur(4px);
+        }
+        .play-btn {
+            width: 48px;
+            height: 48px;
+            background: rgba(255, 255, 255, 0.92);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 18px;
+            color: var(--primary);
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.22);
+            transition: transform 0.3s ease;
+        }
+        .video-card:hover .play-btn {
+            transform: scale(1.08);
+        }
+        .video-duration {
+            position: absolute;
+            right: 12px;
+            bottom: 12px;
+            background: rgba(10, 18, 26, 0.82);
+            border-radius: 14px;
+            padding: 2px 12px;
+            font-size: 12px;
+            color: #fff;
+        }
+        .video-info {
+            padding: 18px;
+        }
+        .video-title {
+            font-size: 16px;
+            font-weight: 700;
+            color: var(--text-main);
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            margin-bottom: 6px;
+        }
+        .video-desc {
+            font-size: 13px;
+            color: var(--text-sub);
+            line-height: 1.6;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            margin-bottom: 12px;
+        }
+        .video-meta {
+            display: flex;
+            gap: 14px;
+            font-size: 12px;
+            color: #8899aa;
+            margin-bottom: 10px;
+        }
+        .video-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+        }
+        .tag {
+            background: #eef2f5;
+            color: #50697a;
+            border-radius: 20px;
+            padding: 3px 12px;
+            font-size: 12px;
+        }
+        .tag-video {
+            background: var(--primary);
+            color: #fff;
+            border-radius: 20px;
+            padding: 3px 12px;
+            font-size: 12px;
+        }
+        /* ============ 相关资讯 ============ */
+        #section-news {
+            background: #f0f6fa;
+        }
+        .news-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 26px;
+            grid-auto-rows: 1fr;
+        }
+        .news-card {
+            background: var(--card-glass);
+            backdrop-filter: blur(4px);
+            border-radius: var(--r-btn);
+            padding: 24px;
+            border: 1px solid rgba(255, 255, 255, 0.6);
+            box-shadow: var(--shadow);
+            transition: all 0.35s ease;
+            min-height: 290px;
+            display: flex;
+            flex-direction: column;
+        }
+        .news-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-hover);
+            border-color: rgba(27, 168, 108, 0.25);
+        }
+        .news-date {
+            font-size: 13px;
+            color: var(--primary);
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+        .news-title {
+            font-size: 16px;
+            font-weight: 700;
+            color: var(--text-main);
+            line-height: 1.45;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            margin-bottom: 10px;
+            min-height: 2.8em;
+        }
+        .news-summary {
+            font-size: 13px;
+            color: var(--text-sub);
+            line-height: 1.65;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            flex: 1;
+            margin-bottom: 14px;
+        }
+        .news-link {
+            font-size: 13px;
+            color: var(--primary);
+            font-weight: 600;
+            margin-top: auto;
+            transition: color 0.3s;
+        }
+        .news-link:hover {
+            color: var(--accent);
+        }
+        /* ============ FAQ ============ */
+        #section-faq {
+            background: #f4f9fc;
+        }
+        .faq-list {
+            max-width: 860px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+        .faq-card {
+            background: rgba(255, 255, 255, 0.72);
+            border-radius: var(--r-btn);
+            border: 1px solid rgba(255, 255, 255, 0.6);
+            box-shadow: var(--shadow);
+            transition: all 0.3s ease;
+            overflow: hidden;
+        }
+        .faq-card:hover {
+            border-color: rgba(27, 108, 168, 0.22);
+            box-shadow: var(--shadow-hover);
+            transform: translateY(-2px);
+        }
+        .faq-header {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            padding: 18px 26px;
+            cursor: pointer;
+            user-select: none;
+        }
+        .faq-header i {
+            font-size: 22px;
+            color: var(--primary);
+            width: 28px;
+            text-align: center;
+        }
+        .faq-title {
+            flex: 1;
+            font-size: 16px;
+            font-weight: 700;
+            color: var(--text-main);
+        }
+        .faq-toggle {
+            font-size: 18px;
+            color: var(--primary);
+            transition: transform 0.3s;
+        }
+        .faq-card.active .faq-toggle {
+            transform: rotate(180deg);
+        }
+        .faq-content {
+            padding: 0 26px 22px;
+            color: var(--text-sub);
+            font-size: 14px;
+            line-height: 1.7;
+            display: none;
+        }
+        .faq-card.active .faq-content {
+            display: block;
+        }
+        .faq-content p {
+            margin-bottom: 4px;
+        }
+        .faq-content ul {
+            padding-left: 18px;
+            list-style: disc;
+            margin-top: 6px;
+        }
+        /* ============ 评论模块 ============ */
+        #section-comment {
+            background: var(--bg-grad);
+        }
+        .comment-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            background: var(--card-glass);
+            border-radius: var(--r-btn);
+            border: 1px solid rgba(255, 255, 255, 0.6);
+            box-shadow: var(--shadow);
+            padding: 36px;
+            display: flex;
+            gap: 36px;
+        }
+        .comment-left {
+            width: 320px;
+            flex-shrink: 0;
+        }
+        .comment-form-card {
+            background: #fff;
+            border-radius: var(--r-btn);
+            padding: 28px;
+            box-shadow: var(--shadow);
+        }
+        .comment-form-card input,
+        .comment-form-card textarea {
+            width: 100%;
+            margin-bottom: 16px;
+            border: 1.5px solid #e4eef4;
+            border-radius: 14px;
+            padding: 12px 16px;
+            font-size: 14px;
+            font-family: inherit;
+            background: #f8fbfd;
+            transition: border-color 0.3s;
+        }
+        .comment-form-card input:focus,
+        .comment-form-card textarea:focus {
+            outline: none;
+            border-color: var(--primary);
+        }
+        .comment-form-card textarea {
+            resize: vertical;
+            min-height: 100px;
+        }
+        .comment-submit {
+            background: var(--primary);
+            color: #fff;
+            border: none;
+            border-radius: 30px;
+            padding: 10px 24px;
+            cursor: pointer;
+            font-size: 14px;
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            transition: all 0.3s;
+        }
+        .comment-submit:hover {
+            background: var(--tea);
+            transform: translateY(-3px);
+        }
+        .comment-right {
+            flex: 1;
+            max-height: 620px;
+            overflow-y: auto;
+            padding-right: 6px;
+        }
+        .comment-card {
+            background: #fff;
+            border-radius: 18px;
+            border: 1px solid #eef3f6;
+            box-shadow: var(--shadow);
+            margin-bottom: 14px;
+            padding: 16px 18px;
+            transition: all 0.25s;
+        }
+        .comment-card:hover {
+            border-color: var(--primary-light);
+            box-shadow: var(--shadow-hover);
+        }
+        .comment-user {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 8px;
+            flex-wrap: wrap;
+        }
+        .avatar {
+            width: 34px;
+            height: 34px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--primary-light), var(--accent));
+            color: #fff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 14px;
+            font-weight: 700;
+        }
+        .nickname {
+            font-weight: 600;
+            font-size: 14px;
+            color: var(--text-main);
+        }
+        .time {
+            margin-left: auto;
+            font-size: 12px;
+            color: #98a8b5;
+        }
+        .comment-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            background: #ecf4fa;
+            color: var(--primary);
+            font-size: 12px;
+            border-radius: 20px;
+            padding: 3px 12px;
+            margin-bottom: 8px;
+        }
+        .comment-text {
+            font-size: 14px;
+            color: #33495a;
+            line-height: 1.65;
+            margin-bottom: 8px;
+        }
+        .comment-actions {
+            display: flex;
+            gap: 20px;
+            font-size: 13px;
+            color: #7e93a3;
+        }
+        .comment-actions span {
+            cursor: pointer;
+            transition: color 0.3s;
+        }
+        .comment-actions span:hover {
+            color: var(--primary);
+        }
+        .comment-scroll-hint {
+            text-align: center;
+            font-size: 13px;
+            color: #96a8b6;
+            padding: 12px 0 4px;
+        }
+        /* ============ 页脚 ============ */
+        .site-footer {
+            background: #0d2330;
+            color: #96b0bf;
+            padding: 32px 0;
+            text-align: center;
+            font-size: 14px;
+        }
+        .site-footer a {
+            color: #c9dfea;
+        }
+        .site-footer .footer-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        /* ============ 响应式 ============ */
+        @media (max-width: 992px) {
+            .adv-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .video-grid,
+            .news-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .banner-inner {
+                flex-direction: column;
+                padding: 60px 20px;
+                gap: 40px;
+            }
+            .banner-right {
+                min-width: auto;
+                width: 100%;
+                max-width: 520px;
+            }
+            .comment-container {
+                flex-direction: column;
+            }
+            .comment-left {
+                width: 100%;
+            }
+        }
+        @media (max-width: 576px) {
+            section {
+                padding: 50px 0 60px;
+            }
+            .section-head h2 {
+                font-size: 24px;
+            }
+            .adv-grid,
+            .video-grid,
+            .news-grid {
+                grid-template-columns: 1fr;
+            }
+            .nav-menu {
+                display: none;
+            }
+            .menu-toggle {
+                display: block;
+            }
+            .nav-menu.open {
+                display: flex;
+                flex-direction: column;
+                position: absolute;
+                top: var(--nav-h);
+                right: 0;
+                background: rgba(15, 58, 82, 0.97);
+                padding: 14px 24px;
+                border-radius: 0 0 0 18px;
+                gap: 12px;
+                min-width: 200px;
+            }
+            .banner-left h1 {
+                font-size: 28px;
+            }
+            .comment-container {
+                padding: 18px;
+            }
+        }
+        /* ============ 滚动进度条 ============ */
+        #scroll-progress {
+            position: fixed;
+            top: 0;
+            left: 0;
+            height: 3px;
+            background: linear-gradient(90deg, var(--primary), var(--accent));
+            z-index: 9999;
+            width: 0%;
+            transition: width 0.2s ease;
+        }
+    </style>
+</head>
+<body>
+    <!-- 滚动进度条 -->
+    <div id="scroll-progress"></div>
+    <!-- 粒子背景 -->
+    <canvas id="particle-bg"></canvas>
+    <!-- ============ 固定导航栏 ============ -->
+    <header class="site-header">
+        <div class="header-inner">
+            <div class="logo-box">
+                <span class="logo-icon">金</span>
+                <span class="logo-text">好看的韩漫免费漫画</span>
+            </div>
+            <nav class="nav-menu" id="navMenu">
+                <a href="#banner">首页</a>
+                <a href="#section-advantage">核心优势</a>
+                <a href="#section-video">精选视频</a>
+                <a href="#section-news">相关资讯</a>
+                <a href="#section-faq">常见问题</a>
+                <a href="#section-comment">评论留言</a>
+            </nav>
+            <span class="menu-toggle" id="menuToggle">☰</span>
+        </div>
+    </header>
+    <!-- ============ 首屏 Banner ============ -->
+    <section id="banner">
+        <div class="container banner-inner">
+            <div class="banner-left">
+                <div class="banner-tag"><i>➤</i> 金湖本地人的在线家园</div>
+                <h1>好看的韩漫免费漫画，<br>连接每一份家乡热忱</h1>
+                <p class="banner-desc">
+                    聚合金湖新闻、民生话题、同城交友、生活服务等多元信息，打造金湖最温暖的线上社区。在这里，听见家乡的声音，遇见志同道合的邻居。
+                </p>
+                <div class="banner-tags-row">
+                    <span class="banner-tag-pill">本地资讯</span>
+                    <span class="banner-tag-pill">民生热点</span>
+                    <span class="banner-tag-pill">同城交友</span>
+                    <span class="banner-tag-pill">生活服务</span>
+                    <span class="banner-tag-pill">金湖美食</span>
+                    <span class="banner-tag-pill">求职招聘</span>
+                </div>
+                <div class="btn-row">
+                    <a href="#section-comment" class="btn-primary">立即加入论坛</a>
+                    <a href="#section-news" class="btn-ghost">浏览热帖</a>
+                </div>
+            </div>
+            <div class="banner-right">
+                <div class="pc-window">
+                    <div class="window-top">
+                        <span class="w-dot w-dot-r"></span>
+                        <span class="w-dot w-dot-y"></span>
+                        <span class="w-dot w-dot-g"></span>
+                        <span class="w-url">www.jinhuforum.com</span>
+                    </div>
+                    <div class="window-body">
+                        <div class="win-col">
+                            <div class="win-product-icon">金</div>
+                            <span class="win-product-name">好看的韩漫免费漫画</span>
+                        </div>
+                        <div class="win-col">
+                            <div class="win-ring-wrap">
+                                <svg width="92" height="92" viewBox="0 0 92 92">
+                                    <circle cx="46" cy="46" r="36" fill="none" stroke="#1e3542" stroke-width="7"/>
+                                    <circle cx="46" cy="46" r="36" fill="none" stroke="#f0b429" stroke-width="7"
+                                            stroke-dasharray="226.19" stroke-dashoffset="62"
+                                            stroke-linecap="round" transform="rotate(-90 46 46)"/>
+                                    <text x="46" y="46" text-anchor="middle" dominant-baseline="central"
+                                          fill="#f0b429" font-size="17" font-weight="800">68%</text>
+                                </svg>
+                            </div>
+                        </div>
+                        <div class="win-col">
+                            <ul class="win-data-list">
+                                <li>今日帖数 <span>2,348</span></li>
+                                <li>在线用户 <span>1,024</span></li>
+                                <li>新注册 <span>128</span></li>
+                                <li>热帖爆棚 <span>🔥99+</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ============ 核心优势 ============ -->
+    <section id="section-advantage">
+        <div class="container">
+            <div class="section-head">
+                <h2>选择好看的韩漫免费漫画的 <span class="highlight">六大优势</span></h2>
+                <p>用心打造真正属于金湖人的互联网社区</p>
+            </div>
+            <div class="adv-grid">
+                <div class="adv-card">
+                    <div class="adv-icon">📰</div>
+                    <h3>本地资讯即时触达</h3>
+                    <p>与金湖县融媒体深度合作，突发新闻、政策动态30分钟快速推送，掌握家乡每一条重要信息。</p>
+                </div>
+                <div class="adv-card">
+                    <div class="adv-icon">💬</div>
+                    <h3>社区互动温暖贴心</h3>
+                    <p>实名制社区氛围，邻居之间互帮互助、真诚交流，让网络社区回归邻里温情。</p>
+                </div>
+                <div class="adv-card">
+                    <div class="adv-icon">🛠️</div>
+                    <h3>便民服务一站搞定</h3>
+                    <p>整合水电缴费、公交查询、医院挂号、政府办事指南等实用功能，服务金湖百姓生活。</p>
+                </div>
+                <div class="adv-card">
+                    <div class="adv-icon">🛡️</div>
+                    <h3>专业版主保驾护航</h3>
+                    <p>40余位版主每日在线值守，各板块管理经验丰富，快速处理各类社区事务。</p>
+                </div>
+                <div class="adv-card">
+                    <div class="adv-icon">🔒</div>
+                    <h3>数据安全多重防护</h3>
+                    <p>全站HTTPS加密、AI风控模型实时拦截违规内容，用户隐私严格保护，杜绝信息泄露。</p>
+                </div>
+                <div class="adv-card">
+                    <div class="adv-icon">📱</div>
+                    <h3>多端体验无缝切换</h3>
+                    <p>手机APP、微信小程序、PC网页三端同步，消息实时互通，随时随地轻松访问。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ============ 精选视频 ============ -->
+    <section id="section-video">
+        <div class="container">
+            <div class="section-head">
+                <h2>精选 <span class="highlight">视频</span> 推荐</h2>
+                <p>用镜头带你遇见不一样的金湖</p>
+            </div>
+            <div class="video-grid">
+                <!-- 卡片1 -->
+                <div class="video-card">
+                    <div class="video-thumbnail" style="background: linear-gradient(135deg, #0f3a52, #1b6ca8 75%);">
+                        <div class="video-cat">🏞️ 城市发现</div>
+                        <div class="play-btn">▶</div>
+                        <div class="video-duration">03:25</div>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">金湖新商圈崛起 市民购物新体验</h3>
+                        <p class="video-desc">实景探访金湖全新商业综合体，多家知名品牌首进金湖，解锁一站式购物休闲新地标。</p>
+                        <div class="video-meta">
+                            <span>🔥 2.3万播放</span>
+                            <span>👍 1,286</span>
+                        </div>
+                        <div class="video-tags">
+                            <span class="tag-video">热门</span>
+                            <span class="tag">城市</span>
+                            <span class="tag">商业</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- 卡片2 -->
+                <div class="video-card">
+                    <div class="video-thumbnail" style="background: linear-gradient(135deg, #2d6a4f, #57a773 80%);">
+                        <div class="video-cat">🌾 乡村振兴</div>
+                        <div class="play-btn">▶</div>
+                        <div class="video-duration">02:48</div>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">金湖乡村振兴示范村巡礼</h3>
+                        <p class="video-desc">走进金湖最美乡村，看特色民宿、生态农业、文创手作如何点亮乡村经济。</p>
+                        <div class="video-meta">
+                            <span>🔥 1.8万播放</span>
+                            <span>👍 986</span>
+                        </div>
+                        <div class="video-tags">
+                            <span class="tag-video">推荐</span>
+                            <span class="tag">乡村</span>
+                            <span class="tag">发展</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- 卡片3 -->
+                <div class="video-card">
+                    <div class="video-thumbnail" style="background: linear-gradient(135deg, #b3473a, #d97706 80%);">
+                        <div class="video-cat">🍜 美食探店</div>
+                        <div class="play-btn">▶</div>
+                        <div class="video-duration">04:10</div>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">金湖街头巷尾的隐秘美食地图</h3>
+                        <p class="video-desc">从深夜大排档到巷子深处的老字号，探寻金湖人记忆深处的那一口家乡味。</p>
+                        <div class="video-meta">
+                            <span>🔥 3.1万播放</span>
+                            <span>👍 2,654</span>
+                        </div>
+                        <div class="video-tags">
+                            <span class="tag-video">爆款</span>
+                            <span class="tag">美食</span>
+                            <span class="tag">探店</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- 卡片4 -->
+                <div class="video-card">
+                    <div class="video-thumbnail" style="background: linear-gradient(135deg, #4a4e69, #9a8c98 80%);">
+                        <div class="video-cat">🎓 教育前沿</div>
+                        <div class="play-btn">▶</div>
+                        <div class="video-duration">05:32</div>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">金湖教育新政解读 家长必看</h3>
+                        <p class="video-desc">金湖县教育局最新学区划分及入学政策深度解析，帮助家长提前做好升学规划。</p>
+                        <div class="video-meta">
+                            <span>🔥 1.5万播放</span>
+                            <span>👍 823</span>
+                        </div>
+                        <div class="video-tags">
+                            <span class="tag-video">热门</span>
+                            <span class="tag">教育</span>
+                            <span class="tag">政策</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- 卡片5 -->
+                <div class="video-card">
+                    <div class="video-thumbnail" style="background: linear-gradient(135deg, #006d77, #48cae4 80%);">
+                        <div class="video-cat">💪 民生行动</div>
+                        <div class="play-btn">▶</div>
+                        <div class="video-duration">02:55</div>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">金湖社区爱心志愿者在行动</h3>
+                        <p class="video-desc">记录金湖志愿者走进社区、关爱老人的温暖瞬间，传递城市温度。</p>
+                        <div class="video-meta">
+                            <span>🔥 2,480播放</span>
+                            <span>👍 468</span>
+                        </div>
+                        <div class="video-tags">
+                            <span class="tag-video">暖心</span>
+                            <span class="tag">公益</span>
+                            <span class="tag">社区</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- 卡片6 -->
+                <div class="video-card">
+                    <div class="video-thumbnail" style="background: linear-gradient(135deg, #1d3557, #457b9d 75%);">
+                        <div class="video-cat">🏘️ 老城记忆</div>
+                        <div class="play-btn">▶</div>
+                        <div class="video-duration">06:18</div>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">金湖老照片征集：那些年一起走过的街巷</h3>
+                        <p class="video-desc">跟着老照片穿越三十年时光，重新触摸金湖的城市记忆，聆听老街坊的故事。</p>
+                        <div class="video-meta">
+                            <span>🔥 1.2万播放</span>
+                            <span>👍 1,056</span>
+                        </div>
+                        <div class="video-tags">
+                            <span class="tag-video">怀旧</span>
+                            <span class="tag">老城</span>
+                            <span class="tag">故事</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ============ 相关资讯 ============ -->
+    <section id="section-news">
+        <div class="container">
+            <div class="section-head">
+                <h2>相关资讯</h2>
+                <p>聚焦金湖大事小情，掌握本地最新动态</p>
+                <div class="divider"></div>
+            </div>
+            <div class="news-grid">
+                <div class="news-card">
+                    <div class="news-date">2026-02-18</div>
+                    <h3 class="news-title">金湖县2026年春季大型招聘会即将启动</h3>
+                    <p class="news-summary">本次招聘会汇聚制造业、新能源、现代服务业等60余家企业，提供岗位超3000个，欢迎返乡人员及高校毕业生前来应聘。</p>
+                    <a href="#" class="news-link">查看详情 →</a>
+                </div>
+                <div class="news-card">
+                    <div class="news-date">2026-02-15</div>
+                    <h3 class="news-title">金湖城区三座口袋公园建成投入使用</h3>
+                    <p class="news-summary">新增绿化面积约2.8万平方米，配备健身器材和儿童游乐区，为周边居民提供了休闲好去处。</p>
+                    <a href="#" class="news-link">查看详情 →</a>
+                </div>
+                <div class="news-card">
+                    <div class="news-date">2026-02-12</div>
+                    <h3 class="news-title">金湖公交线路优化调整 公开征求意见</h3>
+                    <p class="news-summary">计划新增2条通勤快线和1条旅游专线，优化部分站点布局，诚邀广大市民提出宝贵建议。</p>
+                    <a href="#" class="news-link">查看详情 →</a>
+                </div>
+                <div class="news-card">
+                    <div class="news-date">2026-02-08</div>
+                    <h3 class="news-title">金湖县图书馆增设24小时自助服务区</h3>
+                    <p class="news-summary">自助借还书机、电子阅读屏全面上线，助力全民阅读，打造永不闭馆的智慧书房。</p>
+                    <a href="#" class="news-link">查看详情 →</a>
+                </div>
+                <div class="news-card">
+                    <div class="news-date">2026-02-05</div>
+                    <h3 class="news-title">金湖多部门联合开展校园食品安全检查</h3>
+                    <p class="news-summary">对全县40余所中小学食堂进行全覆盖检查，重点排查食材采购、加工流程等环节，确保师生用餐安全。</p>
+                    <a href="#" class="news-link">查看详情 →</a>
+                </div>
+                <div class="news-card">
+                    <div class="news-date">2026-01-28</div>
+                    <h3 class="news-title">金湖老旧小区改造工程进度过半</h3>
+                    <p class="news-summary">今年计划改造老旧小区12个，目前整体进度已达55%，预计10月底全部完工，实现"逆生长"。</p>
+                    <a href="#" class="news-link">查看详情 →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ============ 常见问题 FAQ ============ -->
+    <section id="section-faq">
+        <div class="container">
+            <div class="section-head">
+                <h2>常见问题</h2>
+                <p>关于好看的韩漫免费漫画，你可能想知道的那些事</p>
+            </div>
+            <div class="faq-list">
+                <!-- FAQ 1 -->
+                <div class="faq-card active">
+                    <div class="faq-header">
+                        <i class="fa-question-circle">◆</i>
+                        <span class="faq-title">好看的韩漫免费漫画是什么？</span>
+                        <span class="faq-toggle">▼</span>
+                    </div>
+                    <div class="faq-content">
+                        <p>好看的韩漫免费漫画是江苏省金湖县最大的本地生活交流社区平台，涵盖新闻资讯、民生热点、同城交友、生活服务、美食探店等内容，致力于为金湖市民提供真实、便捷的在线交流空间。</p>
+                        <ul>
+                            <li>好看的韩漫免费漫画成立于2012年，注册用户超过50万；</li>
+                            <li>涵盖12个内容板块，日均发帖量超过2000条；</li>
+                            <li>采用"用户自管+版主审核"的社区治理模式；</li>
+                            <li>与金湖县融媒体中心深度合作；</li>
+                            <li>移动端覆盖率达80%，小程序活跃用户持续增长。</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- FAQ 2 -->
+                <div class="faq-card">
+                    <div class="faq-header">
+                        <i class="fa-question-circle">◆</i>
+                        <span class="faq-title">如何在好看的韩漫免费漫画发布帖子？</span>
+                        <span class="faq-toggle">▼</span>
+                    </div>
+                    <div class="faq-content">
+                        <p>发布帖子是好看的韩漫免费漫画最基础的功能之一。用户注册并登录后，在对应板块点击"发布新帖"按钮，填写标题和正文，支持插入图片和视频，点击提交即可。新用户发布的帖子需经过系统审核后才能展示。</p>
+                        <ul>
+                            <li>登录后才能发帖，新用户需手机号验证；</li>
+                            <li>选择正确板块分类有助于帖子通过审核；</li>
+                            <li>支持Markdown编辑和图片上传；</li>
+                            <li>帖子发布后可在个人中心管理；</li>
+                            <li>恶意灌水会被系统自动拦截。</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- FAQ 3 -->
+                <div class="faq-card">
+                    <div class="faq-header">
+                        <i class="fa-question-circle">◆</i>
+                        <span class="faq-title">好看的韩漫免费漫画有哪些特色功能板块？</span>
+                        <span class="faq-toggle">▼</span>
+                    </div>
+                    <div class="faq-content">
+                        <p>好看的韩漫免费漫画设有金湖茶座、民生聚焦、同城交友、求职招聘、房产信息、美食探店、亲子教育、二手闲置等12个核心板块，同时开设了"金湖圈"围观功能和"呱唧一下"吐槽专区，满足不同需求。</p>
+                        <ul>
+                            <li>金湖茶座是最热门的闲聊板块，日活在3万人以上；</li>
+                            <li>民生聚焦板块与政府有关部门直接对接；</li>
+                            <li>同城交友板块需要实名认证；</li>
+                            <li>二手闲置板块支持一键发布、在线议价；</li>
+                            <li>新推出的"金湖圈"模仿朋友圈形式，互动性强。</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- FAQ 4 -->
+                <div class="faq-card">
+                    <div class="faq-header">
+                        <i class="fa-question-circle">◆</i>
+                        <span class="faq-title">好看的韩漫免费漫画的版主怎么产生？</span>
+                        <span class="faq-toggle">▼</span>
+                    </div>
+                    <div class="faq-content">
+                        <p>版主是好看的韩漫免费漫画内容生态的重要守护者。有意向的用户可以在"站务管理"板块申请，经过管理员审核后公示上岗。版主任期半年，表现优秀者可连任。</p>
+                        <ul>
+                            <li>申请前提：注册时长超过6个月，发帖数超过200；</li>
+                            <li>申请时需要提交一份简单的版面管理规划；</li>
+                            <li>每季度有考核评分，未达标会被劝退；</li>
+                            <li>版主享受专属标识和少量金币奖励；</li>
+                            <li>投诉渠道畅通，用户可随时对版主提出意见。</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- FAQ 5 -->
+                <div class="faq-card">
+                    <div class="faq-header">
+                        <i class="fa-question-circle">◆</i>
+                        <span class="faq-title">好看的韩漫免费漫画如何保障内容安全？</span>
+                        <span class="faq-toggle">▼</span>
+                    </div>
+                    <div class="faq-content">
+                        <p>好看的韩漫免费漫画采用"AI+人工"双重审核机制。所有新帖先经过AI内容安全模型初筛，再由值班版主人工抽查复审。同时设有网络举报入口，用户可以一键举报违规内容。</p>
+                        <ul>
+                            <li>AI模型拦截准确率达到92%；</li>
+                            <li>部署有网络舆情监测系统；</li>
+                            <li>敏感词库动态更新，覆盖政治、暴恐、色情等范畴；</li>
+                            <li>每年组织2次网络安全应急演练；</li>
+                            <li>与本地网警联合建立跨部门联动机制。</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- FAQ 6 -->
+                <div class="faq-card">
+                    <div class="faq-header">
+                        <i class="fa-question-circle">◆</i>
+                        <span class="faq-title">好看的韩漫免费漫画的会员等级体系是什么？</span>
+                        <span class="faq-toggle">▼</span>
+                    </div>
+                    <div class="faq-content">
+                        <p>好看的韩漫免费漫画实行"成长值+勋章"双轨会员体系。用户通过每日签到、发帖、评论等行为获取成长值，成长为铜牌会员、银牌会员、金牌会员至钻石会员，不同等级享有不同权益。</p>
+                        <ul>
+                            <li>签到每天+5成长值，连续签到有额外奖励；</li>
+                            <li>发帖被加精华可获得50成长值；</li>
+                            <li>铜牌会员可设置自定义头像，银牌会员可改昵称；</li>
+                            <li>钻石会员专享专属客服和活动优先权；</li>
+                            <li>每年末举办会员等级年度盛典。</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ============ 评论留言 ============ -->
+    <section id="section-comment">
+        <div class="container">
+            <div class="section-head">
+                <h2>评论留言</h2>
+                <p>听听大家怎么说，也欢迎留下你的声音</p>
+                <div class="divider"></div>
+            </div>
+            <div class="comment-container">
+                <!-- 左侧发布表单 -->
+                <div class="comment-left">
+                    <div class="comment-form-card">
+                        <input type="text" placeholder="你的昵称" maxlength="16" id="commentName"/>
+                        <textarea placeholder="写下你对本站剧集、功能的看法与建议..." rows="4" id="commentContent"></textarea>
+                        <button class="comment-submit" onclick="postComment()">⬆ 发布留言</button>
+                    </div>
+                </div>
+                <!-- 右侧历史评论 -->
+                <div class="comment-right" id="commentList">
+                    <!-- JS动态生成 -->
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ============ 页脚 ============ -->
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <p>© 2026 好看的韩漫免费漫画 JinhuForum.com 版权所有</p>
+            <p style="margin-top:4px;font-size:13px;color:#6f8a9a;">免责声明：本网站所发布内容仅代表用户个人观点，不代表好看的韩漫免费漫画立场。请自觉遵守网络文明公约。</p>
+        </div>
+    </footer>
+    <!-- ============ 结构化数据 Schema.org ============ -->
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [{
+                "@type": "Question",
+                "name": "好看的韩漫免费漫画是什么？",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "好看的韩漫免费漫画是江苏省金湖县最大的本地生活交流社区平台，涵盖新闻资讯、民生热点、同城交友、生活服务等内容，注册用户超过50万，日均发帖量超过2000条。"
+                }
+            }, {
+                "@type": "Question",
+                "name": "如何在好看的韩漫免费漫画发布帖子？",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "注册登录后，在对应板块点击发布新帖，填写标题和正文，支持插入图片和视频，提交后需经过系统审核即可展示。"
+                }
+            }, {
+                "@type": "Question",
+                "name": "好看的韩漫免费漫画有哪些特色功能板块？",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "设有金湖茶座、民生聚焦、同城交友、求职招聘、房产信息、美食探店、亲子教育、二手闲置等12个核心板块。"
+                }
+            }, {
+                "@type": "Question",
+                "name": "好看的韩漫免费漫画的版主怎么产生？",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "用户可在站务管理板块申请，经管理员审核后公示上岗。要求注册超6个月，发帖数超200，每季度考核评分。"
+                }
+            }, {
+                "@type": "Question",
+                "name": "好看的韩漫免费漫画如何保障内容安全？",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "采用AI+人工双重审核机制，AI模型拦截准确率92%，与本地网警联动，敏感词库动态更新。"
+                }
+            }, {
+                "@type": "Question",
+                "name": "好看的韩漫免费漫画的会员等级体系是什么？",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "实行成长值+勋章双轨会员体系，通过签到、发帖、评论获取成长值，分为铜牌、银牌、金牌、钻石四个等级。"
+                }
+            }]
+        }
+    </script>
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "VideoObject",
+            "name": "金湖新商圈崛起 市民购物新体验",
+            "description": "实景探访金湖全新商业综合体，多家知名品牌首进金湖，解锁一站式购物休闲新地标。",
+            "thumbnailUrl": "https://www.jinhuforum.com/thumbnails/shopping-2026.jpg",
+            "uploadDate": "2026-02-10T09:30:00+08:00",
+            "publisher": {
+                "@type": "Organization",
+                "name": "好看的韩漫免费漫画"
+            }
+        }
+    </script>
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "headline": "金湖县2026年春季大型招聘会即将启动",
+            "datePublished": "2026-02-18T08:00:00+08:00",
+            "dateModified": "2026-02-18T10:30:00+08:00",
+            "author": {
+                "@type": "Organization",
+                "name": "好看的韩漫免费漫画编辑部"
+            },
+            "publisher": {
+                "@type": "Organization",
+                "name": "好看的韩漫免费漫画"
+            }
+        }
+    </script>
+    <!-- ============ 自定义脚本 ============ -->
+    <script>
+        // ===== 粒子背景 =====
+        (function() {
+            const canvas = document.getElementById('particle-bg');
+            const ctx = canvas.getContext('2d');
+            let W, H, particles = [];
+            const count = 42;
+            function resize() {
+                W = canvas.width = window.innerWidth;
+                H = canvas.height = window.innerHeight;
+            }
+            window.addEventListener('resize', resize);
+            resize();
+            class Particle {
+                constructor() {
+                    this.x = Math.random() * W;
+                    this.y = Math.random() * H;
+                    this.r = Math.random() * 2.5 + 0.6;
+                    this.speedY = Math.random() * 0.4 + 0.08;
+                    this.speedX = Math.random() * 0.2 - 0.1;
+                    this.alpha = Math.random() * 0.3 + 0.1;
+                    this.color = `rgba(120, 170, 200, ${this.alpha})`;
+                }
+                update() {
+                    this.y += this.speedY;
+                    this.x += this.speedX;
+                    if (this.y > H + 10) this.y = -10;
+                    if (this.x < -10) this.x = W + 10;
+                    if (this.x > W + 10) this.x = -10;
+                }
+                draw() {
+                    ctx.beginPath();
+                    ctx.arc(this.x, this.y, this.r, 0, Math.PI * 2);
+                    ctx.fillStyle = this.color;
+                    ctx.fill();
+                }
+            }
+            for (let i = 0; i < count; i++) particles.push(new Particle());
+            function draw() {
+                ctx.clearRect(0, 0, W, H);
+                particles.forEach(p => { p.update(); p.draw(); });
+                // 连线效果
+                ctx.beginPath();
+                for (let i = 0; i < particles.length; i++) {
+                    for (let j = i + 1; j < particles.length; j++) {
+                        const dx = particles[i].x - particles[j].x;
+                        const dy = particles[i].y - particles[j].y;
+                        const dist = Math.sqrt(dx * dx + dy * dy);
+                        if (dist < 140) {
+                            ctx.strokeStyle = `rgba(100, 150, 180, ${0.12 * (1 - dist / 140)})`;
+                            ctx.lineWidth = 0.6;
+                            ctx.beginPath();
+                            ctx.moveTo(particles[i].x, particles[i].y);
+                            ctx.lineTo(particles[j].x, particles[j].y);
+                            ctx.stroke();
+                        }
+                    }
+                }
+                requestAnimationFrame(draw);
+            }
+            draw();
+        })();
+        // ===== 移动端菜单 =====
+        const toggle = document.getElementById('menuToggle');
+        const navMenu = document.getElementById('navMenu');
+        toggle.addEventListener('click', function() {
+            navMenu.classList.toggle('open');
+        });
+        // ===== 滚动进度条 =====
+        const progress = document.getElementById('scroll-progress');
+        window.addEventListener('scroll', function() {
+            const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+            const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+            const percent = (scrollTop / docHeight) * 100;
+            progress.style.width = percent + '%';
+        });
+        // ===== FAQ 手风琴 =====
+        const faqCards = document.querySelectorAll('.faq-card');
+        faqCards.forEach(card => {
+            const header = card.querySelector('.faq-header');
+            header.addEventListener('click', function() {
+                const isActive = card.classList.contains('active');
+                // 全部折叠
+                faqCards.forEach(c => c.classList.remove('active'));
+                // 如果之前不是active，展开当前
+                if (!isActive) {
+                    card.classList.add('active');
+                }
+            });
+        });
+        // ===== 评论动态生成 =====
+        const commentsData = [
+            { n: '湖畔旅人', t: '好看的韩漫免费漫画的本地新闻更新好快，每天都有新内容！', tag: '热门' },
+            { n: '金湖小喇叭', t: '论坛首页改版后越来越漂亮了，浏览体验不错。', tag: '好评' },
+            { n: '老渔民', t: '在好看的韩漫免费漫画找到了多年未见的老同学，太开心了！', tag: '热议' },
+            { n: '岸边的风', t: '建议增加一个二手交易板块，方便大家置换闲置物品。', tag: '讨论' },
+            { n: '荷都闲人', t: '这几天登录论坛有点卡，服务器需要升级了吧？', tag: '观点' },
+            { n: '清晨露珠', t: '新上线的表情包太有意思了，我天天都在用！', tag: '热门' },
+            { n: '金湖游子', t: '在异地也能随时看家乡论坛动态，真温暖。', tag: '好评' },
+            { n: '三河渔火', t: '希望论坛能多一些亲子活动分享，带娃宝妈求攻略。', tag: '讨论' },
+            { n: '尧帝故里人', t: '论坛的搜索功能不太好用，能不能优化一下？', tag: '观点' },
+            { n: '十里荷香', t: '看到家乡论坛这么热闹，心里暖暖的。', tag: '热议' },
+            { n: '白马湖君', t: '招聘信息很实用，上周刚找到一份好工作！', tag: '好评' },
+            { n: '绿道骑行', t: '经常在论坛约骑友周末一起骑行，找到组织了。', tag: '热门' },
+            { n: '午后奶茶', t: '美食板块推荐的那家炸酱面真的绝了！', tag: '精彩' },
+            { n: '星空下的湖', t: '希望增加夜间模式，晚上逛论坛不刺眼。', tag: '讨论' },
+            { n: '微光城市', t: '民生聚焦板块办得好，上次反映的路灯问题解决很快。', tag: '热议' },
+            { n: '雨后新竹', t: '新手报到！请问怎么发带有图片的帖子？', tag: '观点' },
+            { n: '金湖追梦人', t: '疫情后家乡发展越来越好了，论坛也越来越热闹。', tag: '好评' },
+            { n: '老街旧友', t: '在怀旧板块看到很多小时候的照片，泪目了。', tag: '热议' },
+            { n: '码头故事', t: '建议增加方言音频板块，让在外游子听到乡音。', tag: '讨论' },
+            { n: '湖色青青', t: '同城交友板块真的靠谱，认识了几个志趣相投的朋友。', tag: '热门' },
+            { n: '冲浪小将', t: '手机APP的加载速度还行，就是流量消耗有点大。', tag: '观点' },
+            { n: '静谧花园', t: '希望多一些养花种草的交流板块，新手学习中。', tag: '讨论' },
+            { n: '城市猎人', t: '论坛里的金湖本地中介信息量很大，但需要甄别。', tag: '热议' },
+            { n: '豆花微甜', t: '每次晚上逛好看的韩漫免费漫画，都能看到温暖的帖子。', tag: '好评' },
+            { n: '风过荷塘', t: '体育板块能否组织线下的篮球友谊赛？', tag: '讨论' },
+            { n: '篱笆人家', t: '房产信息更新挺全的，刚在论坛上找到了合适的租房。', tag: '热门' },
+            { n: '麦田守望', t: '希望论坛加强对不实信息的审核，净化网络环境。', tag: '观点' },
+            { n: '星河入梦', t: '在这里看到很多金湖正能量故事，感动！', tag: '热议' },
+            { n: '渡口老翁', t: '版主很负责，上次咨询的问题回复得很详细。', tag: '好评' },
+            { n: '夏日冰淇淋', t: '论坛的小程序好用吗？我先下载体验一下。', tag: '讨论' },
+            { n: '河畔轻扬', t: '金湖油菜花季到了，论坛可以组织摄影大赛！', tag: '精彩' },
+            { n: '湖畔书店', t: '希望有读书会板块，一起交流读书心得。', tag: '讨论' },
+            { n: '静水深流', t: '论坛的界面设计很清爽，点赞！', tag: '热门' },
+            { n: '云上金湖', t: '偶尔会有一些广告帖，希望管理员多关注。', tag: '观点' },
+            { n: '小城故事多', t: '在这里认识了很多热心网友，真的很幸运。', tag: '好评' },
+            { n: '暖阳下的猫', t: '找一个文明养宠讨论区，科学养宠知识共享。', tag: '讨论' },
+            { n: '时光旅人', t: '希望论坛增加语音评论功能，解放双手。', tag: '热议' },
+            { n: '湖风依旧', t: '上次反映的垃圾清理问题，第二天就解决了，效率高！', tag: '热门' },
+            { n: '奔跑的蜗牛', t: '求职板块的HR都很活跃，简历投递反馈快。', tag: '精彩' },
+            { n: '北堤南望', t: '论坛的积分商城在哪里进入？怎么兑换礼品？', tag: '讨论' },
+            { n: '柳岸花明', t: '建议增加二手闲置的验货担保服务，更放心。', tag: '热议' },
+            { n: '夜色金湖', t: '夜宵美食帖深夜放毒，减肥者的天敌！', tag: '热门' },
+            { n: '月下荷影', t: '希望论坛多做一些本地非遗文化的科普内容。', tag: '观点' },
+            { n: '金色湖畔', t: '在外地工作，通过论坛了解家乡变化，真好。', tag: '好评' },
+            { n: '漂流木', t: '我是新用户，请问在哪里看版规呢？', tag: '讨论' },
+            { n: '春风十里', t: '金湖的春天太美了，论坛的摄影作品很出彩！', tag: '精彩' },
+            { n: '星夜微语', t: '手机端回复有时会闪退，能不能优化一下？', tag: '观点' },
+            { n: '半城烟火', t: '在这里感受到了浓浓的邻里情，支持好看的韩漫免费漫画！', tag: '热议' },
+            { n: '守望田野', t: '希望论坛关注农村留守老人的生活需求。', tag: '讨论' },
+            { n: '启航金湖', t: '刚在金湖开了家小店，论坛帮了大忙，谢谢大家！', tag: '好评' }
+        ];
+        const tagIcons = { '热议': '🔥', '热门': '⚡', '理性': '🧠', '观点': '💡', '精彩': '✨', '讨论': '💬', '催更': '⏰', '好评': '👍' };
+        const tagPool = ['热议', '热门', '理性', '观点', '精彩', '讨论', '催更', '好评'];
+        const avatars = '你我他她它浪风星云湖月荷邻'.split('');
+        function getRandomTime() {
+            // 近30天内随机时间
+            const now = new Date();
+            const daysAgo = Math.floor(Math.random() * 30);
+            const hours = Math.floor(Math.random() * 24);
+            const mins = Math.floor(Math.random() * 60);
+            const d = new Date(now.getFullYear(), now.getMonth(), now.getDate() - daysAgo, now.getHours() - hours, now
+                .getMinutes() - mins);
+            return d.toLocaleString('zh-CN', { hour12: false }).replace(/\//g, '-');
+        }
+        function renderComments() {
+            const list = document.getElementById('commentList');
+            const items = commentsData.map((item, idx) => {
+                const tag = item.tag || tagPool[Math.floor(Math.random() * tagPool.length)];
+                const tagIcon = tagIcons[tag] || '💬';
+                const likes = Math.floor(Math.random() * 1000);
+                const rep = Math.floor(Math.random() * 50);
+                const time = getRandomTime();
+                const av = avatars[Math.floor(Math.random() * avatars.length)];
+                return {
+                    ...item,
+                    tag,
+                    tagIcon,
+                    likes,
+                    rep,
+                    time,
+                    avatar: av,
+                    idx
+                };
+            });
+            // 按时间降序排序
+            items.sort((a, b) => new Date(b.time) - new Date(a.time));
+            // 生成HTML
+            list.innerHTML = items.map(c => {
+                return `
+                    <div class="comment-card">
+                        <div class="comment-user">
+                            <span class="avatar">${c.avatar}</span>
+                            <span class="nickname">${c.n}</span>
+                            <span class="time">${c.time}</span>
+                        </div>
+                        <div class="comment-tag">${c.tagIcon} ${c.tag}</div>
+                        <p class="comment-text">${c.t}</p>
+                        <div class="comment-actions">
+                            <span>↩ 回复</span>
+                            <span>👍 ${c.likes}</span>
+                            <span>💬 ${c.rep}</span>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+        }
+        renderComments();
+        // ===== 发布留言 =====
+        function postComment() {
+            const nameInput = document.getElementById('commentName');
+            const contentInput = document.getElementById('commentContent');
+            const name = nameInput.value.trim() || '匿名网友';
+            const content = contentInput.value.trim();
+            if (!content) {
+                alert('留言内容不能为空哦！');
+                return;
+            }
+            const list = document.getElementById('commentList');
+            const now = new Date().toLocaleString('zh-CN', { hour12: false }).replace(/\//g, '-');
+            const newComment = `
+                <div class="comment-card">
+                    <div class="comment-user">
+                        <span class="avatar">金</span>
+                        <span class="nickname">${name}</span>
+                        <span class="time">${now}</span>
+                    </div>
+                    <div class="comment-tag">✨ 新留言</div>
+                    <p class="comment-text">${content}</p>
+                    <div class="comment-actions">
+                        <span>↩ 回复</span>
+                        <span>👍 0</span>
+                        <span>💬 0</span>
+                    </div>
+                </div>
+            `;
+            list.insertAdjacentHTML('afterbegin', newComment);
+            contentInput.value = '';
+            nameInput.value = '';
+        }
+    </script>
+</body>
+</html>
